@@ -1,19 +1,19 @@
 # Fabled Story
 
-**[December 25, 2026 playtest · Build 138](https://github.com/Labbsson/FabledStory-Playtest/releases/tag/playtest-2026-12-25)**  
+**[December 25, 2026 playtest · Build 138](https://github.com/Labbsson/FabledStory-Playtest/releases/tag/playtest-2026-12-25-setup)**  
 Windows 10 or 11 (64-bit) · Single-player with AI companions · Controller or keyboard and mouse
 
 Join the prince’s ceremony in Bainsbrook, defend the city, then take on four missions with your party. This is a work in progress. Online co-op is unavailable in this build.
 
 ## Download and play
 
-[**1. Game ZIP** (1.60 GB)](https://github.com/Labbsson/FabledStory-Playtest/releases/download/playtest-2026-12-25/FabledStory-2026-12-25-1-Game.zip) · [**2. Data ZIP** (1.82 GB)](https://github.com/Labbsson/FabledStory-Playtest/releases/download/playtest-2026-12-25/FabledStory-2026-12-25-2-Data.zip)
+[**Download Fabled Story Setup for Windows**](https://github.com/Labbsson/FabledStory-Playtest/releases/download/playtest-2026-12-25-setup/FabledStory-2026-12-25-Setup.exe)
 
-1. Download **both ZIPs** above. Allow 8 GB of free space for the downloads and extracted game.
-2. Right-click the Game ZIP, choose **Extract All**, and pick an empty folder as the destination. Repeat with the Data ZIP, choosing **the exact same folder**. Let Windows merge the folders.
-3. Open `FabledStory-2026-12-25` and run **`FabledStory.exe`**. Press **E** or Xbox **A** to select **New Game**. If you have a save, choose **Continue** to keep it.
+1. Open `FabledStory-2026-12-25-Setup.exe` and choose **Install**. Allow 8 GB of free space. Setup fetches 3.42 GB from GitHub, including the character models, and checks all 40 files.
+2. Choose **Play** when setup finishes. Press **E** or Xbox **A** to start a **New Game**, or select **Continue** to keep your save.
+3. Follow the gold **Ceremony** marker to the square in Bainsbrook. Move with **WASD** or the left stick. Press **P** or **Start** for the menu.
 
-Follow the gold **Ceremony** marker to the square in Bainsbrook. Move with **WASD** or the left stick. Press **P** or **Start** for the menu.
+**White mannequin or invisible townspeople?** Close the game, run Setup and choose **Install** or **Check files**. If you still have the two original December 25 ZIPs, put them beside Setup with their original filenames. Setup can reuse them. Start the game with **Play** in Setup so you open the verified copy.
 
 ![The hero follows the gold Ceremony marker through Bainsbrook.](./screenshots/bainsbrook-2026-12-25.png)
 
@@ -42,9 +42,9 @@ You can change **Camera up/down** from **Inverted** to **Normal** on the title s
 
 ## Setup help
 
-**If you ended up with two folders**, open `FabledStory-2026-12-25` in the extracted Data folder. Copy the `FabledStory` folder inside it to the folder containing `FabledStory.exe`. Allow Windows to merge them.
+Setup installs to `%LOCALAPPDATA%\FabledStory-Playtest\2026-12-25`. To play again, run Setup and select **Check files** followed by **Play** or open `FabledStory.exe` in that folder. You can play offline once installed.
 
-**Missing characters or a crash at startup?** Check that `FabledStory\Content\Paks` contains `pakchunk0-Windows.ucas`, `pakchunk1-Windows.ucas` and `pakchunk2-Windows.ucas` along with their companion files. Use both ZIPs from this date. Keep earlier builds in separate folders.
+The playtest and setup are unsigned. Windows may show an unknown publisher warning. Download from the official release link above.
 
 **Missing Visual C++ runtime?** The installer is included at `Engine\Extras\Redist\en-us\vc_redist.x64.exe`.
 
